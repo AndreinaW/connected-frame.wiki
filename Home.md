@@ -12,9 +12,13 @@ FramePlus est un objet permettant d'améliorer n'importe quel cadre afin d'en fa
 
 Groupe : 
 - DALLA-NORA Enzo, SI
+
 enzo.dalla-nora@etu.unice.fr
+
 - LARA Jérémy, IAM
+
 jeremy.lara@etu.unice.fr
+
 - Joanna
 
 - Andreina
