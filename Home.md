@@ -1,17 +1,22 @@
-# FramePlus (Temporary)
+# FramePlus _(Nom temporaire)_ : Cadre augmenté
 
-Nom du projet : FramePlus
+**FramePlus** est un objet permettant d'améliorer n'importe quel cadre afin d'en faire un objet connecté. Que ce soit pour une oeuvre ou encore un panneau publicitaire, **FramePlus** s'adaptera à n'importe quelle monture afin d'offrir des services en fonction de vos besoins. Les services offerts vont de la reconnaissance d'expressions du visage à la détection et le calcul du temps de présence devant un cadre quelconque.
 
-Objectif : Cadre augmenté
+![Set of Frames](https://github.com/AndreinaW/connected-frame/blob/master/frames.png)
 
-Description : 
-
-FramePlus est un objet permettant d'améliorer n'importe quel cadre afin d'en faire un objet connecté. Que ce soit pour une oeuvre ou encore un panneau publicitaire, FramePlus s'adaptera à n'importe quelle monture afin d'offrir des services en fonction de vos besoins. Les services offerts vont de la reconnaissance d'expressions du visage à la détection et le calcul du temps de présence devant un cadre quelconque.
-
-
+---
 
 Groupe : 
-- DALLA-NORA Enzo - AL, enzo.dalla-nora@etu.unice.fr
-- LARA Jérémy - IAM, jeremy.lara@etu.unice.fr
-- ŚWIDERSKA Joanna - AL, joanna.swiderska@etu.univ-cotedazur.fr
-- WILHELM Andreina - AL, andreina-simonett.wilhelm-garcia@etu.univ-cotedazur.fr
+- **DALLA-NORA Enzo** - _AL_ - enzo.dalla-nora@etu.unice.fr
+- **LARA Jérémy** - _IAM_ - jeremy.lara@etu.unice.fr
+- **ŚWIDERSKA Joanna** - _AL_ - joanna.swiderska@etu.univ-cotedazur.fr
+- **WILHELM Andreina** - _AL_ - andreina-simonett.wilhelm-garcia@etu.univ-cotedazur.fr
+
+---
+
++ [_Services ambiants_](https://github.com/AndreinaW/connected-frame/wiki/Ambient-Services)
++ [_Description de l'objet_](https://github.com/AndreinaW/connected-frame/wiki/Object-Description)
++ [_Description infrastructurelle de l'objet_](https://github.com/AndreinaW/connected-frame/wiki/Infrastructural-Description)
++ [_Description logiciels embarqués_](https://github.com/AndreinaW/connected-frame/wiki/Embedded-Software-Description)
++ [_Appareils et services additionnels_](https://github.com/AndreinaW/connected-frame/wiki/Other-Devices-And-Digital-Services)
++ [_Description de la logique de composition entre API_](https://github.com/AndreinaW/connected-frame/wiki/API-Logic-Composition-Description)
