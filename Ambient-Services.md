@@ -20,5 +20,4 @@ Scenario 2 (context: publicité):
 
 Un piéton qui se balade en ville s’arrête rapidement devant le panneau de publicité, mais ce n’est pas juste un simple panneau, il a un “FramePlus” attaché. “FramePlus” c’est un boitier qui va pouvoir récupérer des informations sur les expression de visage, le sex, l’âge, ses émotions, etc. grâce au caméra intégrée et grâce aux enceintes il peut avoir aussi de son pour attirer l’attention de la personne et ainsi suite de la garder le plus long temps possible devant la publicité. De cette façon les propriétaires de panneau peuvent avoir les différentes statistiques pour pouvoir mieux cibler ses publicités dans le future et d’augmenter le nombre d’observateurs.
 
-
-![](https://github.com/AndreinaW/connected-frame/blob/master/storyboard_picture.pdf)
+![scenario](https://github.com/AndreinaW/connected-frame/blob/master/storyboard_picture.jpg)
