@@ -2,7 +2,7 @@
 
 Pour ce projet, nous aurons besoin d'une Raspberry PI 3 Model B+ surmontée d'une Grove Pi.
 
-Pour réaliser notre projet, nous aurons besoin de différents capteurs et périphériques:
+Pour réaliser notre projet, nous aurons besoin de différents capteurs et périphériques :
 + Caméra HD pour pouvoir récupérer des images ou des données vidéos (
 + Microphone captant des instructions vocales
 + Hauts-parleurs pour pouvoir énoncer des informations grâce à une synthèse vocale
