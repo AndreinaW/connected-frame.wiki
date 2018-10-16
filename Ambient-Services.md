@@ -22,4 +22,4 @@ Un piéton qui se balade en ville s’arrête rapidement devant le panneau de pu
 
 
 
-([[https://github.com/AndreinaW/connected-frame/storyboard_picture.pdf)
+![](https://github.com/AndreinaW/connected-frame/storyboard_picture.pdf)
