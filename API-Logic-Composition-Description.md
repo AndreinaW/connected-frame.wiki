@@ -1,1 +1,19 @@
 # Description de la Logique de Composition entre API
+
+API utilisées
+
++ Reconnaissance d'expression
+
++ Reconnaissance vocale
+
+API proposées
+
++ Changement du comportement de l'objet
+
++ Récupération des données collectées
+
+Les API proposées offrirons différents services sur l'objet. Bien que la première n'aura besoin d'aucune autre API, la seconde sera le résultat de traitement entre une multitude d'API. En effet, le but étant d'offrir des statistiques et des services divers relatif a l'environnement du cadre augmenté, il est nécessaire de traiter les données acquises par nos capteurs. 
+
+Les données bruts captées seront pré-traitées par l'objet avant d’être envoyées sur une API de traitement correspondant a leur nature. Une fois les analyses effectuées, le raspberry sera en mesure d'exposer ces éléments pour qu'ils soient récupéré par le propriétaire du cadre
+
+
