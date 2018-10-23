@@ -3,7 +3,7 @@
 API utilisées :
 
 + Reconnaissance d'expression
-+ Reconnaissance vocale
++ Reconnaissance vocale: Pour la reconnaissance vocal on va utiliser un logiciel Gladys qui attends les question de côté l' utilisatuer pour ensuite analyser la dite question puis donner une réponse. Voici le lien [lien](https://raspbian-france.fr/gladys-3-raspberry-pi/)
 
 API proposées :
 
