@@ -14,7 +14,7 @@ Groupe :
 
 ---
 
-+ [_Services ambiants_](https://github.com/AndreinaW/connected-frame/wiki/Scenarios)
++ [_Scénarios & Personas_](https://github.com/AndreinaW/connected-frame/wiki/Scenarios)
 + [_Description de l'objet_](https://github.com/AndreinaW/connected-frame/wiki/Object-Description)
 + [_Description de l'architecture matérielle et logicielle du projet_](https://github.com/AndreinaW/connected-frame/wiki/Architectural-And-Material-Project-Description)
 + [_Description infrastructurelle de l'objet_](https://github.com/AndreinaW/connected-frame/wiki/Infrastructural-Description)
