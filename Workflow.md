@@ -21,7 +21,7 @@ C'est ce même serveru qui sera donc responsable d'afficher les données lorsque
 
 ## Workflow scénario 2
 
-Dans cette partie sera détaillée le workflow en prenant en compte le scénario dans lequel un utilisateur utilisera à la fois le microphone embarqué et où les enceintes elles aussi embarquées devront émettre du son (synthèse vocale).
+Dans cette partie sera détaillée le workflow en prenant en compte le scénario dans lequel un utilisateur utilisera à la fois le microphone embarqué et où les enceintes elles aussi embarquées devront émettre du son (synthèse vocale). Pour effectuer la reconnaissance vocal on va utiliser [Kalliope](https://kalliope-project.github.io/) est un assistant vocal personnel. Il attends les question de côté l' utilisatuer pour ensuite les analyser puis donner une réponse. Eventuallement on pourrais utiliser [Gladys](https://raspbian-france.fr/gladys-3-raspberry-pi/).
 
 
 ### Questions
