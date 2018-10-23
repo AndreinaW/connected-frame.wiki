@@ -11,5 +11,7 @@ Pour prendre des images avec une caméra sur raspberry on peut dans un premier t
 4. Nous prévoyons d'envoyer les données extraites (_soit les statistiques liées au visage des personnes s'étant présentées face à l'objet_) à intervalle réguliers (1h, 2h, 24h).
 
 
+Pour faire les 4 étapes précédentes on prévoit d'utiliser node-red pour faciliter toute la communication entre le serveur sur lequel nous enverrons nos statistiques et la raspberry sur laquelle seront récoltées les données.
+
 
 Questions : est-ce que l'on peut poser comme hypothèse que l'on aura toujours un accès internet à disposition (pour éviter d'introduire l'achat d'une clé 4g etc...) ?
