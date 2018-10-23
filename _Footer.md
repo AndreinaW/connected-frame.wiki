@@ -1,1 +1,0 @@
-[**Home Page**](https://github.com/AndreinaW/connected-frame/wiki/Home) | [**Projects Kanban**](https://github.com/AndreinaW/connected-frame/projects)
