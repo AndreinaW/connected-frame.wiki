@@ -2,11 +2,10 @@
 
 ## Scénario 1 - Contexte : musée
 
-Pierre se rend au musée Matisse à Nice se place devant la peinture "Nature morte aux livres". Comme il l'a toujours souhaité, il pose des questions à l'objet FramePlus pour obtenir des informations concernant la peinture : qui est le peintre, que symbolise la peinture, quelle est la date à laquelle le tableau a été peint, etc. L'objet FramePlus, c'est un boîtier attaché au cadre du tableau avec microphone et enceintes intégrées. La caméra embarquée pourra reconnaître la présence d’une personne se tenant en face du tableau. Grâce aux images de la personne prises par la caméra, certaines informations pourront être calculées telles que : le sexe, l’âge, l'ethnie, son émotion, combien de temps elle est restée devant le tableau, etc. Des statistiques pourront alors être calculées et utilisées par les gérants du musée.
+Pierre se rend au musée Matisse à Nice se place devant la peinture "Nature morte aux livres". L'objet FramePlus est attaché au cadre du tableau. Comme Pierre l'a toujours souhaité, grâce à Frameplus, il peut enfin poser les questions qu'il veut pour obtenir des informations concernant la peinture : qui est le peintre, que symbolise la peinture, quelle est la date à laquelle le tableau a été peint, ou tout autre informations dont aurait besoin Pierre.
 
-## Scénario 2 - Contexte : panneau publicitaire
+## Scénario 2 - Contexte : vernissage
 
-Un piéton qui marche en ville s’arrête rapidement devant un panneau publicitaire, mais ce n’est pas juste un simple panneau, il a un "FramePlus" attaché. "FramePlus" c’est un boitier qui va pouvoir récupérer des informations sur la présente faisant face au panneau publicitaire comme l'expression du visage, le sexe, l’âge, l'émotion, etc. Tout ceci est possible grâce à la caméra intégrée à l'objet. Les enceintes intégrées pourront être utilisées pour attirer l'attention des prochains passants. De cette façon les propriétaires des publicités affichées pourront obtenir différentes statistiques pour pouvoir mieux cibler leur publicités et augmenter le nombre d’observateurs.
-
+Pierre se rend à un n-ième vernissage, il passe devant une multitude de tableaux, tout en s'arrêtant devant chacun de ces tableaux en les contemplant. Tous les tableaux étant équipés de FramePlus, des données relatives à Pierre ont été récoltées, comme l'expression de son visage, son sexe, ou encore son âge. Des statistiques pourront alors être extraites et utilisées par Claude. Ce dernier pourra alors avoir des retours quant à ses expositions et adapter le contenu de ses expositions à l'avenir.
 
 ![Storyboard](https://github.com/AndreinaW/connected-frame/blob/master/storyboard_picture.jpg)
