@@ -11,3 +11,5 @@ Pour prendre des images avec une caméra sur raspberry on peut dans un premier t
 4. Nous prévoyons d'envoyer les données extraites (_soit les statistiques liées au visage des personnes s'étant présentées face à l'objet_) à intervalle réguliers (1h, 2h, 24h).
 
 
+
+Questions : est-ce que l'on peut poser comme hypothèse que l'on aura toujours un accès internet à disposition (pour éviter d'introduire l'achat d'une clé 4g etc...) ?
