@@ -2,7 +2,7 @@
 
 API utilisées :
 
-+ Reconnaissance d'expression : On va utiliser un service web [Betaface](https://www.betafaceapi.com/wpa/) qui permet la détection facial et reconnaissance facial. 
++ Reconnaissance d'expression
 + Reconnaissance vocale
 
 API proposées :
