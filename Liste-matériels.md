@@ -18,4 +18,4 @@ Grove Pi+ | 1 | 36.95
 
 
 # Évaluation du coût du prototype
-Avec l'information précédente nous pouvons estimer qu'au niveau matériel le prototype coûtera vers 146 €
+Avec l'information précédente nous pouvons estimer qu'au niveau matériel le prototype coûtera vers _146 €_
