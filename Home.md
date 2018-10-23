@@ -14,7 +14,7 @@ Groupe :
 
 ---
 
-+ [_Existant - État de l'art_](https://github.com/AndreinaW/connected-frame/wiki/Existant)
++ [_Existant - État de l'art_](https://github.com/AndreinaW/connected-frame/wiki/Existant-(%C3%89tat-de-l'art))
 + [_Personas_](https://github.com/AndreinaW/connected-frame/wiki/Personas)
 + [_Scénarios_](https://github.com/AndreinaW/connected-frame/wiki/Scenarios)
 + [_Maquette_](https://github.com/AndreinaW/connected-frame/wiki/Maquette)
