@@ -1,6 +1,10 @@
 # Workflow
 
+## Introduction
+
 Ci-dessous est décrit le workflow des données et des différentes interactions aussi bien entre la partie embarquée (Raspberry PI) que la partie serveur. Nous allons chercher à expliquer du mieux possible toutes les étapes nécessaires à la réalisation et la validation d'un scénario.
+
+## Workflow scénario 1
 
 Prenons le scénario 1 où le contexte est le musée. Nous allons nous concentrer sur l'interaction avec la caméra.
 1. Tout d'abord une personne va venir se positionner devant l'objet. La [caméra](https://www.amazon.fr/Raspberry-Pi-1080p-Module-Cam%C3%A9ra/dp/B01ER2SKFS/ref=sr_1_3?ie=UTF8&qid=1539728075&sr=8-3&keywords=Raspberry+Pi+Camera) va venir capter l'image.  
@@ -13,5 +17,13 @@ Pour prendre des images avec une caméra sur raspberry on peut dans un premier t
 
 Pour faire les étapes précédentes on prévoit d'utiliser **node-red** pour faciliter toute la communication entre le serveur sur lequel nous enverrons nos statistiques et la raspberry sur laquelle seront récoltées les données.
 
+C'est ce même serveru qui sera donc responsable d'afficher les données lorsque les utilisateurs finaux voudront consulter les statistiques.
+
+## Workflow scénario 2
+
+Dans cette partie sera détaillée le workflow en prenant en compte le scénario dans lequel un utilisateur utilisera à la fois le microphone embarqué et où les enceintes elles aussi embarquées devront émettre du son (synthèse vocale).
+
+
+### Questions
 
 Questions : est-ce que l'on peut poser comme hypothèse que l'on aura toujours un accès internet à disposition (pour éviter d'introduire l'achat d'une clé 4g etc...) ?
