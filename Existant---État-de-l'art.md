@@ -1,4 +1,4 @@
-# Existant
+# Existant - État de l'art
 
 Nous avons trouvé des informations par rapport à des [miroirs connectés](https://www.smart-mirror.fr/) qui se rapproche dans un certain sens de notre projet.
 
