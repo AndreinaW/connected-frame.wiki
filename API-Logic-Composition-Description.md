@@ -3,7 +3,7 @@
 API utilisées :
 
 + Reconnaissance d'expression
-+ Reconnaissance vocale: Pour la reconnaissance vocal on va utiliser un logiciel Gladys qui attends les question de côté l' utilisatuer pour ensuite analyser la dite question puis donner une réponse. Voici le lien [lien](https://raspbian-france.fr/gladys-3-raspberry-pi/)
++ Reconnaissance vocale: Pour la reconnaissance vocal on va utiliser Kalliope est un assistant vocal personnel. Il attends les question de côté l' utilisatuer pour ensuite les analyser puis donner une réponse. Voici le [lien](https://kalliope-project.github.io/). Eventuallement on pourrais utiliser également [Gladys](https://raspbian-france.fr/gladys-3-raspberry-pi/).
 
 API proposées :
 
