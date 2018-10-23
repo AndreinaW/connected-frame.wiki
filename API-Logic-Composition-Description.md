@@ -3,7 +3,7 @@
 API utilisées :
 
 + Reconnaissance d'expression : On va utiliser un service web [Betaface](https://www.betafaceapi.com/wpa/) qui permet la détection facial et reconnaissance facial. 
-+ Reconnaissance vocale: Pour la reconnaissance vocal on va utiliser [Kalliope](https://kalliope-project.github.io/) est un assistant vocal personnel. Il attends les question de côté l' utilisatuer pour ensuite les analyser puis donner une réponse. Eventuallement on pourrais utiliser également [Gladys](https://raspbian-france.fr/gladys-3-raspberry-pi/).
++ Reconnaissance vocale: Pour la reconnaissance vocal on va utiliser [Kalliope](https://kalliope-project.github.io/) est un assistant vocal personnel. Il attends les question de côté l' utilisatuer pour ensuite les analyser puis donner une réponse. Eventuallement on pourrais utiliser [Gladys](https://raspbian-france.fr/gladys-3-raspberry-pi/).
 
 API proposées :
 
