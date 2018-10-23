@@ -18,6 +18,8 @@ Groupe :
 + [_Personas_](https://github.com/AndreinaW/connected-frame/wiki/Personas)
 + [_Scénarios_](https://github.com/AndreinaW/connected-frame/wiki/Scenarios)
 + [_Description de l'objet_](https://github.com/AndreinaW/connected-frame/wiki/Maquette)
++ [_Fonctionnalités_](https://github.com/AndreinaW/connected-frame/wiki/Fonctionnalités)
++ [_API Utilisées_](https://github.com/AndreinaW/connected-frame/wiki/API-Utilisées)
 + [_Description de l'architecture matérielle et logicielle du projet_](https://github.com/AndreinaW/connected-frame/wiki/Architectural-And-Material-Project-Description)
 + [_Description infrastructurelle de l'objet_](https://github.com/AndreinaW/connected-frame/wiki/Infrastructural-Description)
 + [_Description logiciels embarqués_](https://github.com/AndreinaW/connected-frame/wiki/Embedded-Software-Description)
