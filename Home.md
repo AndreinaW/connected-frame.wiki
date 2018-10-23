@@ -21,5 +21,4 @@ Groupe :
 + [_Description de l'architecture matérielle et logicielle du projet_](https://github.com/AndreinaW/connected-frame/wiki/Architectural-And-Material-Project-Description)
 + [_Description infrastructurelle de l'objet_](https://github.com/AndreinaW/connected-frame/wiki/Infrastructural-Description)
 + [_Description logiciels embarqués_](https://github.com/AndreinaW/connected-frame/wiki/Embedded-Software-Description)
-+ [_Appareils et services additionnels_](https://github.com/AndreinaW/connected-frame/wiki/Other-Devices-And-Digital-Services)
 + [_Description de la logique de composition entre API_](https://github.com/AndreinaW/connected-frame/wiki/API-Logic-Composition-Description)
