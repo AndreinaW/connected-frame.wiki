@@ -8,10 +8,10 @@ Plus **précisément** nous pensons prendre des photos à intervalle régulier e
 Pour prendre des images avec une caméra sur raspberry on peut dans un premier temps utiliser les commandes suivantes `raspistill -o image.jpg` ainsi que `raspivid -o video.h264 -t 10000`. C'est possible aussi d'utiliser python pour la manipuler comme est montré dans ce [tutorial](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera). Egalement on pourrait se servir de node red afin des captures des images. En utilisant le plug in 'node-red-contrib-camerapi' on récupére les images de respberry pi. Voici le tutorial de simple utilisation : [tutorial_node-red-contrib-camerapi](https://www.youtube.com/watch?v=2FgPskh7VnU).
 2. Une fois la photo capturée c'est à OpenCV de prendre le relais pour traiter l'image. On cherchera dans un premier à détecter la présence d'un visage comme dit précédemment.
 3. Une fois la présence d'une personne détectée, alors, on prendra des images à intervalle plus rapprochés (comme décris dans le 1.). On se servira de OpenCV pour faire du traitement d'image (détourage du visage, couleur de l'image en noire et blanc) pour réduire la taille de l'image (pour optimiser la vitesse de traitement ?) et pouvoir extraire des données depuis ces images traitées
-4. Nous prévoyons d'envoyer les données extraites (_soit les statistiques liées au visage des personnes s'étant présentées face à l'objet_) à intervalle réguliers (1h, 2h, 24h).
+4. Nous prévoyons d'envoyer les données extraites (_soit les statistiques liées au visage des personnes s'étant présentées face à l'objet_) à intervalle régulier (1h, 2h, 24h).
+5. Notre serveur sera écrit en **Python** et communiquera avec une base de données **MongoDB**.
 
-
-Pour faire les 4 étapes précédentes on prévoit d'utiliser node-red pour faciliter toute la communication entre le serveur sur lequel nous enverrons nos statistiques et la raspberry sur laquelle seront récoltées les données.
+Pour faire les étapes précédentes on prévoit d'utiliser **node-red** pour faciliter toute la communication entre le serveur sur lequel nous enverrons nos statistiques et la raspberry sur laquelle seront récoltées les données.
 
 
 Questions : est-ce que l'on peut poser comme hypothèse que l'on aura toujours un accès internet à disposition (pour éviter d'introduire l'achat d'une clé 4g etc...) ?
