@@ -1,11 +1,9 @@
-# Description de la Logique de Composition entre API
-
-API utilisées :
+# API utilisées :
 
 + Reconnaissance d'expression
 + Reconnaissance vocale
 
-API proposées :
+# API proposées :
 
 + Changement du comportement de l'objet
 + Récupération des données collectées
