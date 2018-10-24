@@ -16,8 +16,6 @@ ou
 
 Pour la connectivité matérielle (réseau), la Raspberry PI 3 Model B+ est équippée d'une puce Wi-Fi et peut aussi communiquer en Bluetooth. Dans le cas où une connexion internet est nécessaire mais qu'il n'y a pas d'accès réseau à proximité, il sera toujours possible d'équiper l'objet d'une clé 4G pour lui fournir l'accès internet nécessaire.
 
-Par ailleurs, sachant la complexité qu'implique la détection faciale un libraire ou un API est envisagé d'être utilisé pour pouvoir générer les statistiques nécessaires. De moment nous avons trouvé l'API [Betaface](https://www.betafaceapi.com/wpa/) qui semble bien complète, mais en étant payant la version gratuite présent quelques limitations au niveau de requêtes possibles par jour donc nous continuons à la recherche en essayant d'en trouver un plus adoptée à nos besoins.
-
 Les différents environnement de développement seront les suivants :
 + C++ pour la partie de traitement logiciel des images
 + Node-Red sur Raspberry (basé sur serveur Node.js)
