@@ -1,7 +1,10 @@
 # API utilisées :
 
-+ Reconnaissance d'expression
-+ Reconnaissance vocale
+### Reconnaissance facial et d'expression
+Sachant la complexité qu'implique la détection facial un API sera utilisé pour pouvoir générer les statistiques nécessaires. Nous avons trouvé l'API [Face++](https://www.faceplusplus.com/) qui est capable de détecter les visages, les émotions et de faire des analyses pour obtenir des données comme l'age, le sexe et l'ethnicité de la personne. Dans son version gratuit il offre la possibilité d'utiliser toutes les fonctionnalités, mais avec un limite d'une requête par second que ne sera pas un problème pour la création de notre prototype.
+
+### Reconnaissance vocale
+Pour effectuer la reconnaissance vocal nous allons utiliser [Kalliope](https://kalliope-project.github.io/) qui est un assistant vocal personnel. Il attends les question de côté l' utilisateur pour ensuite les analyser puis donner une réponse. Éventuellement nous pourrions utiliser [Gladys](https://raspbian-france.fr/gladys-3-raspberry-pi/) qui est aussi un assistant vocal.
 
 # API proposées :
 
@@ -9,6 +12,7 @@
 + Récupération des données collectées
 
 Les API proposées offriront différents services sur l'objet. Bien que la première n'aura besoin d'aucune autre API, la seconde sera le résultat de traitement entre une multitude d'API. En effet, le but étant d'offrir des statistiques et des services divers relatifs a l'environnement du cadre augmenté, il est nécessaire de traiter les données acquises par nos capteurs. 
+
 
 Les données brutes captées seront pré-traitées par l'objet avant d’être envoyées sur une API de traitement correspondant a leur nature. Une fois les analyses effectuées, le raspberry sera en mesure d'exposer ces éléments pour qu'ils soient récupérés par le propriétaire du cadre.
 
