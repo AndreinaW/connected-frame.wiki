@@ -21,11 +21,22 @@ On va pouvoir également rajouter les données dans notre objet. Les données vo
 On pourrait utiliser API de type REST car elle garanti un simplicité et clarté. Les réponses du serveur pour les API REST vont être délivrées dans le format JSON. Pour définir les requêtes que le client peut effectuer on va utiliser les méthodes suivantes:
 
 + dans les cas de : Changement du comportement de l'objet on aura
-/PATCH/state - pour pouvoir changé le comportement de notre objet en fonction de son comportement 
+- pour pouvoir changé les valeurs de l'état des capteurs on va utiliser:
 
+/PATCH/state/camera - changer la valeur de l'état de la camera
+/PATCH/state/microphone - changer la valeur de l'état du microphone
+/PATCH/state/speakers - changer la valeur de l'état des hautes-parleurs
+/PATCH/state/lightsensor - changer la valeur de l'état du capteur de luminosité
 
+-correspondent pour pouvoir récupérer la valeur de de l'état des capteurs:
 
-dans les cas de : Récupération des données collectées
+/GET/state/camera 
+/GET/state/microphone
+/GET/state/speakers
+/GET/state/lightsensor
+
+dans les cas de : Récupération des données collectées on va avoir:
+
 /GET/data - pour récupérer les données collectées
 /POST/audiofiles - pour pouvoir transmettre les fichiers contenant les liens vers les fichiers audios
 
