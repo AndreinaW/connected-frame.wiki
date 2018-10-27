@@ -38,6 +38,15 @@ Nous utiliserons des API de type REST car elles garantissent simplicité et clar
     | /GET/state/speakers    | Récupère la valeur de l'état des hautes-parleurs      |
     | /GET/state/lightsensor | Récupère la valeur de l'état du capteur de luminosité |
 
+  + Création des valeurs d'état des capteurs :
+
+    | Chemins                | Action                                                |
+    |:-----------------------|:------------------------------------------------------|
+    | /POST/state/camera      | Crée la valeur de l'état de la camera             |
+    | /POST/state/microphone  | Crée la valeur de l'état du microphone            |
+    | /POST/state/speakers    | Crée la valeur de l'état des hautes-parleurs      |
+    | /POST/state/lightsensor | Crée la valeur de l'état du capteur de luminosité |
+
 +  API de récupération des données collectées par les capteurs :
 
 | Chemins          | Action                                                             |
