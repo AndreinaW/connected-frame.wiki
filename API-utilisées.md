@@ -21,6 +21,7 @@ On va pouvoir également rajouter les données dans notre objet. Les données vo
 On pourrait utiliser API de type REST car elle garanti un simplicité et clarté. Les réponses du serveur pour les API REST vont être délivrées dans le format JSON. Pour définir les requêtes que le client peut effectuer on va utiliser les méthodes suivantes:
 
 + dans les cas de changement du comportement de l'objet on aura: 
+
 Pour pouvoir changé les valeurs de l'état des capteurs on va utiliser:
 
 /PATCH/state/camera - changer la valeur de l'état de la camera
