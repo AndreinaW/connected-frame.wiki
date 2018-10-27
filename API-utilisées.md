@@ -16,4 +16,13 @@ Les API proposées offriront différents services sur l'objet. Bien que la premi
 
 Les données brutes captées seront pré-traitées par l'objet avant d’être envoyées sur une API de traitement correspondant a leur nature. Une fois les analyses effectuées, le raspberry sera en mesure d'exposer ces éléments pour qu'ils soient récupérés par le propriétaire du cadre.
 
+On va pouvoir également rajouter les données dans notre objet. Les données vont être représentées en tant que les fichiers contenant le liens vers les sites web où se trouve les fichiers audios. Dans le cas où on va utiliser notre objet pour transformer les informations via les haut-parleurs(par example les publicités, une description des peintures) on va se servir de ceux fichiers audios.
+
+
+On pourrait utiliser API de type REST car elle garanti un simplicité et clarté. Les réponses du serveur pour les API REST vont être délivrées dans le format JSON. Pour définir les requêtes que le client peut effectuer on va utiliser les méthodes suivantes:
+
+/GET/data - pour récupérer les données collectées
+/POST/audiofiles - pour pouvoir transmettre les fichiers contenant les liens vers les fichiers audios
+
+
 
