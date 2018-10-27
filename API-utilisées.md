@@ -39,6 +39,7 @@ Correspondent, pour pouvoir récupérer la valeur de de l'état des capteurs:
 + dans les cas de récupération des données collectées on va avoir:
 
 /GET/data - pour récupérer les données collectées
+
 /POST/audiofiles - pour pouvoir transmettre les fichiers contenant les liens vers les fichiers audios
 
 
