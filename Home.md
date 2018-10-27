@@ -21,7 +21,7 @@ Groupe :
 + [_Fonctionnalités_](https://github.com/AndreinaW/connected-frame/wiki/Fonctionnalités)
 + [_API Utilisées_](https://github.com/AndreinaW/connected-frame/wiki/API-Utilisées)
 + [_Description de l'architecture matérielle et logicielle du projet_](https://github.com/AndreinaW/connected-frame/wiki/Description-de-l'architecture-mat%C3%A9rielle-et-logicielle-du-projet)
-+ [_Description Infrastructurelle de l'Objet_](https://github.com/AndreinaW/connected-frame/wiki/Description-Infrastructurelle-de-l'Objet)
++ [_Description Infrastructurelle de l'Objet_](https://github.com/AndreinaW/connected-frame/wiki/Description-Infrastructurelle)
 + [_Description logiciel embarqué_](https://github.com/AndreinaW/connected-frame/wiki/Description-logiciel-embarqué)
 + [_Description de la logique de composition entre API_](https://github.com/AndreinaW/connected-frame/wiki/Description-de-la-Logique-de-Composition-entre-API)
 + [_Workflow_](https://github.com/AndreinaW/connected-frame/wiki/Workflow)
