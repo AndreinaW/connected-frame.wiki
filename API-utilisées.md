@@ -11,8 +11,7 @@ Pour effectuer la reconnaissance vocale nous allons utiliser [Kalliope](https://
 + Changement du comportement de l'objet
 + Récupération des données collectées
 
-Les API proposées offriront différents services sur l'objet. Bien que la première n'aura besoin d'aucune autre API, la seconde sera le résultat de traitement entre une multitude d'API. En effet, le but étant d'offrir des statistiques et des services divers relatifs a l'environnement du cadre augmenté, il est nécessaire de traiter les données acquises par nos capteurs. 
-
+Les API proposées offriront différents services sur l'objet. Bien que la première n'aura besoin d'aucune autre API, la seconde sera le résultat de traitement entre une multitude d'API. En effet, le but étant d'offrir des statistiques et des services divers relatifs a l'environnement du cadre augmenté, il est nécessaire de traiter les données acquises par nos capteurs. Pour pouvoir mettre en place la possibilité de changement de comportement de l'objet on va créer les variables, qui vont représentés chacune une de capteur dont notre objet. Elle vont prendre une de deux valeurs possibles: ACTIVE/INACTIVE pour pouvoir caractérisé l'état de capteur afin de définir si on va s'en servir ou pas.
 
 Les données brutes captées seront pré-traitées par l'objet avant d’être envoyées sur une API de traitement correspondant a leur nature. Une fois les analyses effectuées, le raspberry sera en mesure d'exposer ces éléments pour qu'ils soient récupérés par le propriétaire du cadre.
 
@@ -21,8 +20,15 @@ On va pouvoir également rajouter les données dans notre objet. Les données vo
 
 On pourrait utiliser API de type REST car elle garanti un simplicité et clarté. Les réponses du serveur pour les API REST vont être délivrées dans le format JSON. Pour définir les requêtes que le client peut effectuer on va utiliser les méthodes suivantes:
 
++ dans les cas de : Changement du comportement de l'objet on aura
+/PATCH/state - pour pouvoir changé le comportement de notre objet en fonction de son comportement 
+
+
+
+dans les cas de : Récupération des données collectées
 /GET/data - pour récupérer les données collectées
 /POST/audiofiles - pour pouvoir transmettre les fichiers contenant les liens vers les fichiers audios
+
 
 
 
