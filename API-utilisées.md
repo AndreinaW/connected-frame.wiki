@@ -25,8 +25,11 @@ On pourrait utiliser API de type REST car elle garanti un simplicité et clarté
 Pour pouvoir changé les valeurs de l'état des capteurs on va utiliser:
 
 /PATCH/state/camera - changer la valeur de l'état de la camera
+
 /PATCH/state/microphone - changer la valeur de l'état du microphone
+
 /PATCH/state/speakers - changer la valeur de l'état des hautes-parleurs
+
 /PATCH/state/lightsensor - changer la valeur de l'état du capteur de luminosité
 
 Correspondent, pour pouvoir récupérer la valeur de de l'état des capteurs:
