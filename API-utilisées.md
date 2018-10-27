@@ -15,36 +15,34 @@ Les API proposées offriront différents services sur l'objet. Bien que la premi
 
 Les données brutes captées seront pré-traitées par l'objet avant d’être envoyées sur une API de traitement correspondant a leur nature. Une fois les analyses effectuées, le raspberry sera en mesure d'exposer ces éléments pour qu'ils soient récupérés par le propriétaire du cadre.
 
-On va pouvoir également rajouter les données dans notre objet. Les données vont être représentées en tant que les fichiers contenant le liens vers les sites web où se trouve les fichiers audios. Dans le cas où on va utiliser notre objet pour transformer les informations via les haut-parleurs(par example les publicités, une description des peintures) on va se servir de ceux fichiers audios.
+On va pouvoir également rajouter les données dans notre objet. Les données vont être représentées en tant que les fichiers contenant le liens vers les sites web où se trouve les fichiers audios. Dans le cas où nous allons utiliser notre objet pour transformer les informations via les haut-parleurs (par example les publicités, une description des peintures) on va se servir de ces fichiers audios.
 
 
-On pourrait utiliser API de type REST car elle garanti un simplicité et clarté. Les réponses du serveur pour les API REST vont être délivrées dans le format JSON. Pour définir les requêtes que le client peut effectuer on va utiliser les méthodes suivantes:
+Nous utiliserons des API de type REST car elles garantissent simplicité et clarté. Les réponses du serveur pour les API REST vont être délivrées dans le format JSON. Pour définir les requêtes que le client peut effectuer on va utiliser les méthodes suivantes :
 
-+ dans les cas de changement du comportement de l'objet on aura: 
++ API de changement du comportement de l'objet :
+    + Changement des valeurs d'état des capteurs :
 
-Pour pouvoir changé les valeurs de l'état des capteurs on va utiliser:
+    | Chemins                  | Action                                              |
+    |:-------------------------|:----------------------------------------------------|
+    | /PATCH/state/camera      | Change la valeur de l'état de la camera             |
+    | /PATCH/state/microphone  | Change la valeur de l'état du microphone            |
+    | /PATCH/state/speakers    | Change la valeur de l'état des hautes-parleurs      |
+    | /PATCH/state/lightsensor | Change la valeur de l'état du capteur de luminosité |
+    + Récupération des valeurs d'état des capteurs :
 
-/PATCH/state/camera - changer la valeur de l'état de la camera
+    | Chemins                | Action                                                |
+    |:-----------------------|:------------------------------------------------------|
+    | /GET/state/camera      | Récupère la valeur de l'état de la camera             |
+    | /GET/state/microphone  | Récupère la valeur de l'état du microphone            |
+    | /GET/state/speakers    | Récupère la valeur de l'état des hautes-parleurs      |
+    | /GET/state/lightsensor | Récupère la valeur de l'état du capteur de luminosité |
 
-/PATCH/state/microphone - changer la valeur de l'état du microphone
++  API de récupération des données collectées par les capteurs :
 
-/PATCH/state/speakers - changer la valeur de l'état des hautes-parleurs
-
-/PATCH/state/lightsensor - changer la valeur de l'état du capteur de luminosité
-
-Correspondent, pour pouvoir récupérer la valeur de de l'état des capteurs:
-
-/GET/state/camera 
-/GET/state/microphone
-/GET/state/speakers
-/GET/state/lightsensor
-
-+ dans les cas de récupération des données collectées on va avoir:
-
-/GET/data - pour récupérer les données collectées
-
-/POST/audiofiles - pour pouvoir transmettre les fichiers contenant les liens vers les fichiers audios
-
-
+| Chemins          | Action                                                             |
+|:-----------------|:-------------------------------------------------------------------|
+| /GET/data        | Récupére les données collectées (statistiques "_en vrac_")         |
+| /POST/audiofiles | Transmet les fichiers contenant les liens vers les fichiers audios |
 
 
