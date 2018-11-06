@@ -22,4 +22,6 @@ C'est ce même serveur qui sera donc responsable d'afficher les données lorsque
 ## Workflow scénario 2
 
 Dans cette partie sera détaillée le workflow en prenant en compte le scénario dans lequel un utilisateur utilisera à la fois le microphone embarqué et où les enceintes elles aussi embarquées devront émettre du son (synthèse vocale). Pour effectuer la reconnaissance vocal on va utiliser [Kalliope](https://kalliope-project.github.io/) est un assistant vocal personnel. Il attends les question de côté l' utilisateur pour ensuite les analyser puis donner une réponse. Éventuellement on pourrais utiliser [Gladys](https://raspbian-france.fr/gladys-3-raspberry-pi/).
-1. Tout d'abord notre utilisateur doit se positionner devant l'objet et ensuite elle devrais commencer à parler. Notre microphone va enregistrer sa voix qui seront prochainment recupérer par Kalliope qui va en retirer les mot clé.
+1. Tout d'abord notre utilisateur doit se positionner devant l'objet. Pour apprednre les
+
+ et ensuite elle devrais commencer à parler. Notre microphone va enregistrer sa voix qui seront prochainment recupérer par Kalliope qui va en retirer les mot clé.
