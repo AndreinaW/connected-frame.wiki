@@ -22,6 +22,9 @@ C'est ce même serveur qui sera donc responsable d'afficher les données lorsque
 ## Workflow scénario 2
 
 Dans cette partie sera détaillée le workflow en prenant en compte le scénario dans lequel un utilisateur utilisera à la fois le microphone embarqué et où les enceintes elles aussi embarquées devront émettre du son (synthèse vocale). Pour effectuer la reconnaissance vocal on va utiliser [Kalliope](https://kalliope-project.github.io/) est un assistant vocal personnel. Il attends les question de côté l' utilisateur pour ensuite les analyser puis donner une réponse. Éventuellement on pourrais utiliser [Gladys](https://raspbian-france.fr/gladys-3-raspberry-pi/).
-1. Tout d'abord notre utilisateur doit se positionner devant l'objet. Pour apprednre les
 
- et ensuite elle devrais commencer à parler. Notre microphone va enregistrer sa voix qui seront prochainment recupérer par Kalliope qui va en retirer les mot clé.
+Dans le scénario 1 notre contexte est le musée. Nous allons nous concentrer sur les interactions avec le microphone et les hautes-parleurs.
+
+1. Tout d'abord notre utilisateur devrait se positionner devant l'objet. Il a la possibilité de poser certains questions à notre objet grâce au software Kalliope integré et ensuite avoir en répons. Le mot clé "Kalliope" va déclancher le mécanisme et ainsi notre systéme sera à l'écoute. Toute les questions vont devoir prendre une forme "Kalliope + la question que nous allons vouloir poser", example "Kalliope give me the infromations about the painter". Utilisateur va donc devoir commencer à parler devant notre objet et le microphone va l'enregistrer. 
+2. Ensuite ce Kalliope qui va prendre le rélais. Si le format de la question posée est accepté alors l'utilisateur aura sa réponse en forme vocal grâce aux enceintes bluetooth. C'est à nous de décider quel type de questions ainsi que leur réponses seront disponibles aux utilisateurs. Principalement ils vont dépondre de context et des informations que nous aimerons transmettre. Nous allons aussi rendre accessible aux nos clients un service qui va permettre d'élargir la base des connaissance de Kalliope. Ce service sera une application mobile "Kalliope" pour les androids. 
+
