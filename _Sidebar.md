@@ -10,16 +10,16 @@
 
 [Description Infrastructurelle de l'Objet](https://github.com/AndreinaW/connected-frame/wiki/Description-Infrastructurelle)
 
-[Description logiciel embarqué](https://github.com/AndreinaW/connected-frame/wiki/Description-logiciel-embarqué)
+[API Utilisées](https://github.com/AndreinaW/connected-frame/wiki/API-Utilisées)
 
 [Description de la logique de composition entre API](https://github.com/AndreinaW/connected-frame/wiki/Description-de-la-Logique-de-Composition-entre-API)
+
+[Description logiciel embarqué](https://github.com/AndreinaW/connected-frame/wiki/Description-logiciel-embarqué)
 
 [Liste matériels](https://github.com/AndreinaW/connected-frame/wiki/Liste-mat%C3%A9riels)
 
 [Fonctionnalités](https://github.com/AndreinaW/connected-frame/wiki/Fonctionnalités)
 
-[API Utilisées](https://github.com/AndreinaW/connected-frame/wiki/API-Utilisées)
+[Planning](https://github.com/AndreinaW/connected-frame/wiki/Planning)
 
 [Workflow](https://github.com/AndreinaW/connected-frame/wiki/Workflow)
-
-[Planning](https://github.com/AndreinaW/connected-frame/wiki/Planning)
