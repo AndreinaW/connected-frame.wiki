@@ -2,7 +2,7 @@ Pour le planning à vernir nous utiliserons un approche Agile basé sur des spri
 
 ## Sprint 1
 
-Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'environnement de travail. Ajout des services à minima (Kalliope et OpenCV). Envoi d'une image à la détection d'un visage vers Face API puis émission vers le service de statistiques. Requête utilisateur vers Kalliope et transmission de la réponse obtenue (aussi via Kalliope) sur une enceinte Bluetooth.
+Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'environnement de travail sur un Raspberry PI. Ajout des services à minima (Kalliope et OpenCV). Envoi d'une image à la détection d'un visage vers Face API puis émission vers le service de statistiques. Requête utilisateur vers Kalliope et transmission de la réponse obtenue (aussi via Kalliope) sur une enceinte Bluetooth.
 
 ## Sprint 2
 
