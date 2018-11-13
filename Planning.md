@@ -10,15 +10,18 @@ Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'
 
 ## Sprint 3 :
 
-
+Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition ...).
 
 ## Sprint 4 :
 
+Exposition des données de notre service sous forme visuelles (graphe, charte...).
 
 ## Sprint 5 :
 
+Différenciation de 2 visages et de leurs évolutions distinctes basiques (position sur l'image).
 
 ## Sprint 6 :
+
 
 
 ## Sprint 7 :
