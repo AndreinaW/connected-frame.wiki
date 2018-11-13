@@ -2,14 +2,19 @@
 
 ## Architecture matérielle
 
-Au niveau des composants et de l'architecture matérielle, nous avons une **Raspberry PI Model B+** qui sera le coeur de notre objet connecté. Sur un des ports USB de la Raspberry viendra se brancher une carte son externe USB Cette dernière est surmontée
+Au niveau des composants et de l'architecture matérielle, nous avons une **Raspberry PI Model B+** qui sera le coeur de notre objet connecté. Sur un des ports USB de la Raspberry viendra se brancher une **carte son externe USB** qui accueillera un **microphone**. Toujours sur la **Raspberry** viendra se brancher une **caméra Raspberry PI** pour capturer vidéo et image.
+
+La Raspberry sera surmontée d'une carte **Grove PI+** sur laquelle viendra se brancher un capteur de luminosité.  
+La caméra embarquée et le capteur de luminosité viendront se placer sur la façade de l'objet.
+
+Enfin nous disposerons d'enceintes Bluetooth qui communiqueront donc en via Bluetooth avec la Raspberry. Le Bluetooth étant un protocole de communication sans-fil, nous pourrons aisément disposer nos enceintes comme bon nous semble à condition bien sûr que celles-ci soient à porter de la Raspberry.
+
+L'accès internet se fera via Wi-Fi préférentiellement. Si jamais aucun réseau Wi-Fi n'est détecté, alors il y aura toujours possibilité de se brancher directement en Ethernet (RJ-45).
 
 ## Description logicielle
 
 Le projet sera basé sur du traitement de son environnement, aussi bien visuel que sonore, avant de mettre à disposition les résultats au propriétaire du cadre.
 
-Des capteurs seront donc disposés sur notre raspberry (caméra, le capteur de luminosité et micro) afin de capter son environnement. Par la suite, une phase de pré-traitement permettant de réduire à l'essentiel les données sera appliquée. Elles seront ensuite envoyées a différents services qui offrent une analyse détaillée de nos éléments (tels que le service Cloud Face API proposé par Microsoft Azure). Enfin, un serveur mettra a disposition les résultats qui pourront être récupérés via une API.
+Ainsi nous disposeront d'un ensemble de logiciels embarqués sur la Raspberry directement, puis nous aurons aussi une partie serveur pour traiter puis exposer les données.
 
-Des enceintes connecté par le bluetooth seront également disponibles et utilisées pour délivrer certains services. Par exemple, dans le cas de l'observation d'une oeuvre d'art, un visiteur fera une requête vocale. Le raspberry catpera l'audio et la soumettra à Kalliope (pile logicielle) qui est directement embarqué sur la cette dernière et qui nous servira de passerelle vers des services externes tels que les outils de traduction _Text-To-Speech_ ainsi que _Speech-To-Text_ nous permettant d'interpréter la demande et d'en extraire une réponse. Ainsi Les informations relatives à la demande seront alors prononcées par les enceintes. Le fait que on va utiliser les haut-parleurs avec un bluetooth va permettre de les place dans l'endroit conçu pour ca.
-
-L' integrité sera placer dans un boîtier de forme rectangulaire qui aura une découpure pour que le camera et le capteur de luminosité puissent capter son environment.
+Dans un premier temps sur la Raspberry sera embarqué OpenCV pour effectuer un de la détection de visage uniquement ainsi que Kalliope, un assistant vocal totalement paramétrable. La communication du son en Bluetooth vers les enceintes depuis la Raspberry seront gérées par Kalliope mais peut aussi se faire via ligne de commande (**ALSA** : Advanced Linux Sound Architecture)
