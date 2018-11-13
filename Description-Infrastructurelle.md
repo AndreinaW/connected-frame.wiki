@@ -9,7 +9,7 @@ Pour ce projet, nous aurons besoin d'une Raspberry PI 3 Model B+ surmontée d'un
 
 Aucun actionneur n'est nécessaire pour ce projet.
 
-Nous aurons besoin de librairies permettant le traitement d'image avant de les envoyées telles que :
+Nous aurons besoin de bibliothèques permettant le traitement d'image avant de les envoyées telles que :
 + [OpenCV](https://opencv.org/) _(C++)_  
 ou
 + [OpenCV-Python](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_bindings/py_table_of_contents_bindings/py_table_of_contents_bindings.html#py-table-of-content-bindings)
