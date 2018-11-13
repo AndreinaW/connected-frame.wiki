@@ -8,7 +8,8 @@ Nous prévoyons pour notre objet de fournir plusieurs fonctionnalités telles qu
     2. Sexe
     3. Personne souriant ou non
     4. Emotions de la personne (colère, mépris, dégoût, peur, joie, neutre, tristesse, surprise, ...)
-Ces statistiques seront principales et dans un premier temps à destination des propriétaires des cadres augmentés.
+
+   Ces statistiques seront principales et dans un premier temps à destination des propriétaires des cadres augmentés.
 - Alerte Mail déclenchée lorsque la caméra ne peut plus capter correctement l'image à cause soit d'un contre-jour, soit d'un endroit trop sombre ou simplement parce que la vue de la caméra est obstruée (Détection à l'aide d'un capteur de luminosité).
 
 ## Vision avancée
