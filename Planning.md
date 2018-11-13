@@ -26,7 +26,7 @@ Différenciation de plusieurs visages intelligente (reconnaissance de visage).
 
 ## Sprint 7 :
 
-
+Implémentation du capteur de luminosité avec levé d'alerte a partir d'un certain seuil.
 
 ## Sprint 8 :
 
