@@ -18,7 +18,9 @@ Exposition des données de notre service sous forme visuelles (graphe, charte, e
 
 ## Sprint 5
 
-Différenciation de 2 visages et de leurs évolutions distinctes basiques (position sur l'image). Impression d'enveloppe s'il faut encore. Opération _update_ et _delete_ sur les questions/réponses de Kalliope. Implémentation des méthodes qui vont nous permettre de retrouver parmis toutes les données, seulement ceux qui regarde les personage avec caractéristiques données, pour en ensuite récupérer des informations. Ainsi on va pouvoir avoir des statistiques concentré seulement une catégorie donnée. Example: dans le cas des sociétés d'optique on va devoir fournir seulement des statistiques sur des personnes qui portent des lunette afin de savoir dans quels endroits placer des publicités pour viser le plus grand nombre des personnes.
+Différenciation de 2 visages et de leurs évolutions distinctes basiques (position sur l'image). Impression d'enveloppe s'il faut encore. Opération _update_ et _delete_ sur les questions/réponses de Kalliope. 
+
+Implémentation des méthodes qui vont nous permettre de retrouver parmis toutes les données, seulement ceux qui regarde les personage avec caractéristiques données, pour en ensuite récupérer des informations. Ainsi on va pouvoir avoir des statistiques concentré seulement une catégorie donnée. Example: dans le cas des sociétés d'optique on va devoir fournir seulement des statistiques sur des personnes qui portent des lunette afin de savoir dans quels endroits placer des publicités pour viser le plus grand nombre des personnes.
 
 ## Sprint 6 
 
@@ -26,11 +28,11 @@ Différenciation de plusieurs visages intelligente (reconnaissance de visage). D
 
 ## Sprint 7
 
-Implémentation du capteur de luminosité avec levé d'alerte (envoi de message) à partir d'un certain seuil. Développement d'une application Android.
+Implémentation du capteur de luminosité avec levé d'alerte (envoi de message) à partir d'un certain seuil. Suite de l'application.
 
 ## Sprint 8
 
-Mise en place physique du projet, avec intégration du système dans notre enveloppe. Développement d'une application Android.
+Mise en place physique du projet, avec intégration du système dans notre enveloppe. Suite de l'application.
 
 ## Sprint 9
 
