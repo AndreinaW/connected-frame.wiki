@@ -22,7 +22,7 @@ Différenciation de 2 visages et de leurs évolutions distinctes basiques (posit
 
 ## Sprint 6 
 
-Différenciation de plusieurs visages intelligente (reconnaissance de visage). On va appliquer des algorithmes plus compliqué. 
+Différenciation de plusieurs visages intelligente (reconnaissance de visage). Application des algorithmes plus compliqués. 
 
 ## Sprint 7
 
