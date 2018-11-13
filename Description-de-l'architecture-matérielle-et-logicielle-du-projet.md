@@ -7,9 +7,9 @@ Au niveau des composants et de l'architecture matérielle, nous avons une **Rasp
 La Raspberry sera surmontée d'une carte **Grove PI+** sur laquelle viendra se brancher un capteur de luminosité.  
 La caméra embarquée et le capteur de luminosité viendront se placer sur la façade de l'objet.
 
-Enfin nous disposerons d'enceintes Bluetooth qui communiqueront donc en via Bluetooth avec la Raspberry. Le Bluetooth étant un protocole de communication sans-fil, nous pourrons aisément disposer nos enceintes comme bon nous semble à condition bien sûr que celles-ci soient à porter de la Raspberry.
+Enfin nous disposerons d'enceintes **Bluetooth** qui communiqueront donc en via Bluetooth avec la Raspberry. Le Bluetooth étant un protocole de communication sans-fil, nous pourrons aisément disposer nos enceintes comme bon nous semble à condition bien sûr que celles-ci soient à porter de la Raspberry.
 
-L'accès internet se fera via Wi-Fi préférentiellement. Si jamais aucun réseau Wi-Fi n'est détecté, alors il y aura toujours possibilité de se brancher directement en Ethernet (RJ-45).
+L'accès internet se fera via **Wi-Fi** préférentiellement. Si jamais aucun réseau Wi-Fi n'est détecté, alors il y aura toujours possibilité de se brancher directement en **Ethernet** (RJ-45).
 
 ## Description logicielle
 
