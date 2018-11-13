@@ -1,4 +1,4 @@
-Pour le planning à vernir nous utiliserons un approche Agile basé sur des sprints pour un développement itérative. Voici les différents sprints:
+Pour le planning à vernir nous utiliserons un approche Agile basé sur des sprints pour un développement itérative. Chaque sprint aura une durée d'une semaine. Voici les différents sprints:
 
 ## Sprint 1
 
@@ -6,31 +6,31 @@ Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'envi
 
 ## Sprint 2
 
-Mise en place des capteurs et intégration OpenCV et Kalliope sur une seule et unique Raspberry. Fabrication de maquette de boîtier pour notre objet en utilisant le logiciel conçu pour ca.
+Intégration OpenCV et Kalliope sur une seule et unique Raspberry. Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage. Modélisation complète de l'enveloppe basique pour le raspberry. Définition de l'API à mettre en place pour l'exposition des statistiques ainsi comme pour la configuration de Kalliope. 
 
 ## Sprint 3
 
-Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage. Extraction de plusieurs données et exposition sur l'API de notre service. Modélisation de l'enveloppe basique pour le raspberry. Implementation d'un walking skeleton de API qui va permettre de rajouter des questions/réponses aux qui Kalliope va répondre.
+Identification et liaison d'utilisateur et leur raspberry. Lister tous les raspberry d'un même utilisateur. Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition, etc.). Allumer/éteindre Kalliope à travers l'API. Impression d'enveloppe et correction de modèle s'il faut.
 
 ## Sprint 4
 
-Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition, etc.). Modélisation complète de l'enveloppe. Exposition des données de notre service sous forme visuelles (graphe, charte, etc.). Impression d'enveloppe et correction de modèle s'il faut. La suite du développement de API questions/réponses pour Kalliope.  
+Exposition des données de notre service sous forme visuelles (graphe, charte, etc.). Impression d'enveloppe et correction de modèle s'il faut. Opérations CRUD pour la configuration des questions/réponses qui Kalliope peut attendre/dire, d'abord on commencera pour implémenter _create_ et _read_.  
 
 ## Sprint 5
 
-Différenciation de 2 visages et de leurs évolutions distinctes basiques (position sur l'image). Impression d'enveloppe.  Implementation des méthodes qui vont nous permettre de retrouver parmis toutes les données, seulement ceux qui regarde les personage avec caractéristiques données, pour en ensuite récupérer des informations. Ainsi on va pouvoir avoir des statistiques concentré seulement une catégorie donnée. Example: dans le cas des sociétés d'optique on va devoir fournir seulement des statistiques sur des personnes qui portent des lunette afin de savoir dans quels endroits placer des publicités pour viser le plus grand nombre des personnes.
+Différenciation de 2 visages et de leurs évolutions distinctes basiques (position sur l'image). Impression d'enveloppe s'il faut encore. Opération _update_ et _delete_ sur les questions/réponses de Kalliope. Implémentation des méthodes qui vont nous permettre de retrouver parmis toutes les données, seulement ceux qui regarde les personage avec caractéristiques données, pour en ensuite récupérer des informations. Ainsi on va pouvoir avoir des statistiques concentré seulement une catégorie donnée. Example: dans le cas des sociétés d'optique on va devoir fournir seulement des statistiques sur des personnes qui portent des lunette afin de savoir dans quels endroits placer des publicités pour viser le plus grand nombre des personnes.
 
 ## Sprint 6 
 
-Différenciation de plusieurs visages intelligente (reconnaissance de visage). Application des algorithmes plus compliqués. 
+Différenciation de plusieurs visages intelligente (reconnaissance de visage). Développement d'une application Android très simple pour l'utilisation du cadre connecté.
 
 ## Sprint 7
 
-Implémentation du capteur de luminosité avec levé d'alerte a partir d'un certain seuil. La mise en place du service de message afin d' informer les propriétaires de l'objet si la valeur maximale du seuil de luminosité est dépassée depuis un certain temps.
+Implémentation du capteur de luminosité avec levé d'alerte (envoi de message) à partir d'un certain seuil. Développement d'une application Android.
 
 ## Sprint 8
 
-Mise en place physique du projet, avec intégration du système dans notre enveloppe. 
+Mise en place physique du projet, avec intégration du système dans notre enveloppe. Développement d'une application Android.
 
 ## Sprint 9
 
