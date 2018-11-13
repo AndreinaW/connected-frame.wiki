@@ -1,4 +1,4 @@
-Pour le planning à vernir nous utiliserons un approche Agile avec quelques sprints pour un développement itérative. Voici les différents sprints:
+Pour le planning à vernir nous utiliserons un approche Agile basé sur des sprints pour un développement itérative. Voici les différents sprints:
 
 ## Sprint 1 :
 
