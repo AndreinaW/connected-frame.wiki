@@ -1,5 +1,3 @@
-# Description de l'architecture matérielle et logicielle du projet
-
 ## Architecture matérielle
 
 Au niveau des composants et de l'architecture matérielle, nous avons une **Raspberry PI Model B+** qui sera le coeur de notre objet connecté. Sur un des ports USB de la Raspberry viendra se brancher une **carte son externe USB** qui accueillera un **microphone**. Toujours sur la **Raspberry** viendra se brancher une **caméra Raspberry PI** pour capturer vidéo et image.
