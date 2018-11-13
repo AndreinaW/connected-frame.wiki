@@ -11,5 +11,3 @@ Groupe :
 - **LARA Jérémy** - _IAM_ - jeremy.lara@etu.unice.fr
 - **ŚWIDERSKA Joanna** - _AL_ - joanna.swiderska@etu.univ-cotedazur.fr
 - **WILHELM Andreina** - _AL_ - andreina-simonett.wilhelm-garcia@etu.univ-cotedazur.fr
-
----
