@@ -16,7 +16,7 @@ Produit | # | Prix (€)
 ------- | --- | ---:
 Raspberry Pi 3 | 1 | 42.70
 Grove Pi+ | 1 | 36.95 
-
+JBL Enceinte Bluetooth | 1 | 25.97
 
 # Évaluation du coût du prototype
-Avec l'information précédente nous pouvons estimer qu'au niveau matériel le prototype coûtera vers _160 €_. Au niveau du logiciel nous utiliserons les versions gratuites des API donc il n'aura pas de coût additionnel.
+Avec l'information précédente nous pouvons estimer qu'au niveau matériel le prototype coûtera vers _185 €_. Au niveau du logiciel nous utiliserons les versions gratuites des API donc il n'aura pas de coût additionnel.
