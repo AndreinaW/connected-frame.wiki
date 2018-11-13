@@ -17,4 +17,4 @@ Le projet sera basé sur du traitement de son environnement, aussi bien visuel q
 
 Ainsi nous disposeront d'un ensemble de logiciels embarqués sur la Raspberry directement, puis nous aurons aussi une partie serveur pour traiter puis exposer les données.
 
-Dans un premier temps sur la Raspberry sera embarqué OpenCV pour effectuer un de la détection de visage uniquement ainsi que Kalliope, un assistant vocal totalement paramétrable. La communication du son en Bluetooth vers les enceintes depuis la Raspberry seront gérées par Kalliope mais peut aussi se faire via ligne de commande (**ALSA** : Advanced Linux Sound Architecture)
+Dans un premier temps sur la Raspberry sera embarqué **OpenCV** pour effectuer un de la détection de visage uniquement ainsi que **Kalliope**, un assistant vocal totalement paramétrable. La communication du son en Bluetooth vers les enceintes depuis la Raspberry seront gérées par Kalliope mais peut aussi se faire via ligne de commande (**ALSA** : Advanced Linux Sound Architecture)
