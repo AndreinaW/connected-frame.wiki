@@ -35,3 +35,4 @@ Mise en place physique du projet, avec intégration du système dans notre envel
 
 ## Sprint 9 :
 
+Finalisation du produit, nettoyage et mise en production.
