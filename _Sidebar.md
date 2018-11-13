@@ -1,6 +1,6 @@
 [Home](https://github.com/AndreinaW/connected-frame/wiki)
 
-[Existant - État de l'art](https://github.com/AndreinaW/connected-frame/wiki/Existant)
+[Existant - État de l'art](https://github.com/AndreinaW/connected-frame/wiki/%C3%89tat-de-l'art)
 
 [Scénarios](https://github.com/AndreinaW/connected-frame/wiki/Scenarios)
 
