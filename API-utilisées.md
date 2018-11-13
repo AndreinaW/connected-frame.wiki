@@ -2,12 +2,12 @@
 
 ## Détection, reconnaissance et émotion faciale
 
-Nous utiliserons l'API qui se nomme [Face API](https://azure.microsoft.com/en-us/services/cognitive-services/face/) proposé par le service Cloud [Microsoft Azure](https://azure.microsoft.com/en-us/). Il y a plusieurs API proposées au sein même de ce service notamment les API : Detect
+Nous utiliserons l'API qui se nomme [Face API](https://azure.microsoft.com/en-us/services/cognitive-services/face/) proposé par le service Cloud [Microsoft Azure](https://azure.microsoft.com/en-us/). Il y a plusieurs API proposées au sein même de ce service notamment les API : [Detect](https://westcentralus.dev.cognitive.microsoft.com/docs/services/563879b61984550e40cbbe8d/operations/563879b61984550f30395236), [Find Similar](https://westcentralus.dev.cognitive.microsoft.com/docs/services/563879b61984550e40cbbe8d/operations/563879b61984550f30395237), [Group](https://westcentralus.dev.cognitive.microsoft.com/docs/services/563879b61984550e40cbbe8d/operations/563879b61984550f30395238), [Identify](https://westcentralus.dev.cognitive.microsoft.com/docs/services/563879b61984550e40cbbe8d/operations/563879b61984550f30395239), [Verify](https://westcentralus.dev.cognitive.microsoft.com/docs/services/563879b61984550e40cbbe8d/operations/563879b61984550f3039523a).
+Acutellement, un compte Microsoft Azure en contrat gratuit permet de profiter du service **Face API** avec **20** requêtes par minutes maximum ainsi qu'une limite de **30'000** requêtes par mois sur ce service, et cela indéfiniement.
 
-Sachant la complexité qu'implique la détection faciale une API sera utilisée pour pouvoir générer les statistiques nécessaires. Nous avons trouvé l'API [Face++](https://www.faceplusplus.com/) qui est capable de détecter les visages, les émotions et de faire des analyses pour obtenir des données comme l'age, le sexe et l'ethnicité de la personne. Dans sa version gratuite il offre la possibilité d'utiliser toutes les fonctionnalités, mais avec une limite d'une requête par seconde ce qui ne sera pas un problème pour la création de notre prototype.
+## Text To Speech et Speech To Text
 
-## Reconnaissance vocale
-Pour effectuer la reconnaissance vocale nous allons utiliser [Kalliope](https://kalliope-project.github.io/) qui est un assistant vocal personnel. Il est en attente des questions d'un utilisateur pour ensuite les analyser puis donner une réponse. Éventuellement nous pourrions utiliser [Gladys](https://raspbian-france.fr/gladys-3-raspberry-pi/) qui est aussi un assistant vocal.
+Pour cette partie de reconnaissance vocale nous allons utiliser [Kalliope](https://kalliope-project.github.io/) qui est un assistant vocal personnel. Il permettra en fait d'agir comme passerelle vers des services consommés de _Text-To-Speech_ ainsi que _Speech-To-Text_. Kalliope permet de définir quel est le fournisseur de ces services que nous souhaitons consommés, offrant ainsi plus de flexibilité si jamais un des services consommé venait à ne plus être accessible, nous pourrions ainsi aisément en changer.
 
 # API proposées :
 
