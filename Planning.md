@@ -6,15 +6,15 @@ Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'envi
 
 ## Sprint 2
 
-Intégration OpenCV et Kalliope sur une seule et unique Raspberry. Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage. Extraction de plusieurs données et exposition sur l'API de notre service. Modélisation de l'enveloppe basique pour le raspberry.
+Intégration OpenCV et Kalliope sur une seule et unique Raspberry. Fabrication de maquette de boîtier pour notre objet en software conçu pour ca.
 
 ## Sprint 3
 
-Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition, etc.). Modélisation complète de l'enveloppe. Implementation d'un walking skeleton de API qui va permettre de rajouter des questions/réponses aux qui Kalliope va répondre.
+Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage. Extraction de plusieurs données et exposition sur l'API de notre service. Modélisation de l'enveloppe basique pour le raspberry. Implementation d'un walking skeleton de API qui va permettre de rajouter des questions/réponses aux qui Kalliope va répondre.
 
 ## Sprint 4
 
-Exposition des données de notre service sous forme visuelles (graphe, charte, etc.). Impression d'enveloppe et correction de modèle s'il faut. La suite du développement de API questions/réponses pour Kalliope.  
+Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition, etc.). Modélisation complète de l'enveloppe. Exposition des données de notre service sous forme visuelles (graphe, charte, etc.). Impression d'enveloppe et correction de modèle s'il faut. La suite du développement de API questions/réponses pour Kalliope.  
 
 ## Sprint 5
 
