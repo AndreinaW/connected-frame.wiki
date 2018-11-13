@@ -1,5 +1,3 @@
-# Description Infrastructurelle de l'Objet
-
 Pour ce projet, nous aurons besoin d'une Raspberry PI 3 Model B+ surmontée d'une Grove Pi. Ainsi comme différents capteurs et périphériques :
 
 + Caméra pour pouvoir récupérer des images ou des données vidéos
