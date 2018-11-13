@@ -22,9 +22,10 @@ Différenciation de 2 visages et de leurs évolutions distinctes basiques (posit
 
 ## Sprint 6 :
 
-
+Différenciation de plusieurs visages intelligente (reconnaissance de visage).
 
 ## Sprint 7 :
+
 
 
 ## Sprint 8 :
