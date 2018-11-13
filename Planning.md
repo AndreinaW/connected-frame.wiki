@@ -10,7 +10,7 @@ Intégration OpenCV et Kalliope sur une seule et unique Raspberry. Implémenter 
 
 ## Sprint 3
 
-Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition, etc.). Modélisation complète de l'enveloppe.
+Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition, etc.). Modélisation complète de l'enveloppe. Implementation des méthodes qui vont nous permettre de retrouver parmis toutes les données, seulement ceux qui regarde les personage avec caractéristiques données, pour en ensuite récupérer des informations. Ainsi on va pouvoir avoir des statistiques concentré seulement une catégorie donnée. Example: dans le cas des sociétés d'optique on va devoir fournir seulement des statistiques sur des personnes qui portent des lunette afin de savoir dans quels endroits placer des publicités pour viser le plus grand nombre des personnes.
 
 ## Sprint 4
 
