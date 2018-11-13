@@ -4,10 +4,9 @@
 
 Au niveau des composants et de l'architecture matérielle, nous avons une **Raspberry PI Model B+** qui sera le coeur de notre objet connecté. Sur un des ports USB de la Raspberry viendra se brancher une **carte son externe USB** qui accueillera un **microphone**. Toujours sur la **Raspberry** viendra se brancher une **caméra Raspberry PI** pour capturer vidéo et image.
 
-La Raspberry sera surmontée d'une carte **Grove PI+** sur laquelle viendra se brancher un capteur de luminosité.  
-La caméra embarquée et le capteur de luminosité viendront se placer sur la façade de l'objet.
+La Raspberry sera surmontée d'une carte **Grove PI+** sur laquelle viendra se brancher un capteur de luminosité. La caméra embarquée et le capteur de luminosité viendront se placer sur la façade de l'objet.
 
-Enfin nous disposerons d'enceintes **Bluetooth** qui communiqueront donc en via Bluetooth avec la Raspberry. Le Bluetooth étant un protocole de communication sans-fil, nous pourrons aisément disposer nos enceintes comme bon nous semble à condition bien sûr que celles-ci soient à porter de la Raspberry.
+Enfin nous disposerons d'enceintes qui communiqueront via **Bluetooth** avec la Raspberry. Le Bluetooth étant un protocole de communication sans-fil, nous pourrons aisément disposer nos enceintes comme bon nous semble à condition bien sûr que celles-ci soient à porter de la Raspberry.
 
 L'accès internet se fera via **Wi-Fi** préférentiellement. Si jamais aucun réseau Wi-Fi n'est détecté, alors il y aura toujours possibilité de se brancher directement en **Ethernet** (RJ-45).
 
