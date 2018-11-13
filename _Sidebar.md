@@ -4,6 +4,8 @@
 
 [Scénario](https://github.com/AndreinaW/connected-frame/wiki/Description-des-Services-Ambiants-%C3%A0-l'usager)
 
+[Fonctionnalités](https://github.com/AndreinaW/connected-frame/wiki/Fonctionnalités)
+
 [Description de l'architecture matérielle et logicielle du projet](https://github.com/AndreinaW/connected-frame/wiki/Description-de-l'architecture-mat%C3%A9rielle-et-logicielle-du-projet)
 
 [Description Infrastructurelle de l'Objet](https://github.com/AndreinaW/connected-frame/wiki/Description-Infrastructurelle)
@@ -17,8 +19,6 @@
 [Maquette](https://github.com/AndreinaW/connected-frame/wiki/Maquette)
 
 [Liste matériels](https://github.com/AndreinaW/connected-frame/wiki/Liste-mat%C3%A9riels)
-
-[Fonctionnalités](https://github.com/AndreinaW/connected-frame/wiki/Fonctionnalités)
 
 [Planning](https://github.com/AndreinaW/connected-frame/wiki/Planning)
 
