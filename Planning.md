@@ -22,11 +22,11 @@ Différenciation de 2 visages et de leurs évolutions distinctes basiques (posit
 
 ## Sprint 6 
 
-Différenciation de plusieurs visages intelligente (reconnaissance de visage).
+Différenciation de plusieurs visages intelligente (reconnaissance de visage). On va appliquer des algorithmes plus compliqué. 
 
 ## Sprint 7
 
-Implémentation du capteur de luminosité avec levé d'alerte a partir d'un certain seuil.
+Implémentation du capteur de luminosité avec levé d'alerte a partir d'un certain seuil. 
 
 ## Sprint 8
 
