@@ -10,7 +10,7 @@ Intégration OpenCV et Kalliope sur une seule et unique Raspberry. Implémenter 
 
 ## Sprint 3
 
-Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition, etc.). Modélisation complète de l'enveloppe.
+Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition, etc.). Modélisation complète de l'enveloppe. Implementation d'un walking skeleton de API qui va permettre de rajouter des questions/réponses aux qui Kalliope va répondre.
 
 ## Sprint 4
 
