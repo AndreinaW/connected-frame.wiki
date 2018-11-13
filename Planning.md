@@ -6,7 +6,7 @@ Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'envi
 
 ## Sprint 2
 
-Mise en place des capteurs et intégration OpenCV et Kalliope sur une seule et unique Raspberry. Fabrication de maquette de boîtier pour notre objet en software conçu pour ca.
+Mise en place des capteurs et intégration OpenCV et Kalliope sur une seule et unique Raspberry. Fabrication de maquette de boîtier pour notre objet en utilisant le logiciel conçu pour ca.
 
 ## Sprint 3
 
