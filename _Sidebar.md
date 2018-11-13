@@ -23,3 +23,5 @@
 [API Utilisées](https://github.com/AndreinaW/connected-frame/wiki/API-Utilisées)
 
 [Workflow](https://github.com/AndreinaW/connected-frame/wiki/Workflow)
+
+[Planning](https://github.com/AndreinaW/connected-frame/wiki/Planning)
