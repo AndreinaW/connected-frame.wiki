@@ -2,7 +2,7 @@
 
 [Existant - État de l'art](https://github.com/AndreinaW/connected-frame/wiki/%C3%89tat-de-l'art)
 
-[Scénarios](https://github.com/AndreinaW/connected-frame/wiki/Scenarios)
+[Description des Services Ambiants à l'usager](https://github.com/AndreinaW/connected-frame/wiki/Description-des-Services-Ambiants-%C3%A0-l'usager)
 
 [Maquette](https://github.com/AndreinaW/connected-frame/wiki/Maquette)
 
