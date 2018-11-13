@@ -1,15 +1,30 @@
-# Planning
+Pour le planning à vernir nous utiliserons un approche Agile avec quelques sprints pour un développement itérative. Voici les différents sprints:
 
-Pour le planning à vernir nous utiliserons un approche _Agile_ avec quelques sprints pour un développement itérative. Voici les différents sprints:
+## Sprint 1:
 
-## Sprint 1
+Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'environnement de travail. Ajout des services a minima (Kalliope et OpenCV). Envoi d'une image à la détection d'un visage vers Face API. Réponse de Kalliope sur une enceinte Bluetooth.
 
-Finaliser la mise en place des outils de travail et de matériels sur une même Raspberry. Correction de problème d'enceintes Bluetooth. Définition et implémentation des services apportés par l’API au niveau de Kalliope.
+## Sprint 2:
 
-## Sprint 2
+Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage
+
+## Sprint 3:
 
 
-## Sprint 3
+
+## Sprint 4:
 
 
-## Sprint 4
+## Sprint 5:
+
+
+## Sprint 6:
+
+
+## Sprint 7:
+
+
+## Sprint 8:
+
+
+## Sprint 9:
