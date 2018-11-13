@@ -1,37 +1,37 @@
 Pour le planning à vernir nous utiliserons un approche Agile basé sur des sprints pour un développement itérative. Voici les différents sprints:
 
-## Sprint 1 :
+## Sprint 1
 
-Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'environnement de travail. Ajout des services a minima (Kalliope et OpenCV). Envoi d'une image à la détection d'un visage vers Face API puis émission vers le service de statistiques. Requête utilisateur vers Kalliope et transmission de la réponse obtenue (aussi via Kalliope) sur une enceinte Bluetooth.
+Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'environnement de travail. Ajout des services à minima (Kalliope et OpenCV). Envoi d'une image à la détection d'un visage vers Face API puis émission vers le service de statistiques. Requête utilisateur vers Kalliope et transmission de la réponse obtenue (aussi via Kalliope) sur une enceinte Bluetooth.
 
-## Sprint 2 :
+## Sprint 2
 
-Intégration OpenCV et Kalliope sur une seule et unique Raspberry.  
-Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage. Extraction de plusieurs données et exposition sur l'API de notre service. Modélisation de l'enveloppe basique pour le raspberry.
+Intégration OpenCV et Kalliope sur une seule et unique Raspberry. Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage. Extraction de plusieurs données et exposition sur l'API de notre service. Modélisation de l'enveloppe basique pour le raspberry.
 
-## Sprint 3 :
+## Sprint 3
 
-Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition ...). Modélisation complète de l'enveloppe. Implementation d'un walking skeleton de notre API qui va permettre de rajouter des nouvelles question et réponses possiblés pour Kalliope.
-## Sprint 4 :
+Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition, etc.). Modélisation complète de l'enveloppe.
 
-Exposition des données de notre service sous forme visuelles (graphe, charte...). 
+## Sprint 4
 
-## Sprint 5 :
+Exposition des données de notre service sous forme visuelles (graphe, charte, etc.). Impression d'enveloppe et correction de modèle s'il faut.
 
-Différenciation de 2 visages et de leurs évolutions distinctes basiques (position sur l'image).
+## Sprint 5
 
-## Sprint 6 :
+Différenciation de 2 visages et de leurs évolutions distinctes basiques (position sur l'image). Impression d'enveloppe.
+
+## Sprint 6 
 
 Différenciation de plusieurs visages intelligente (reconnaissance de visage).
 
-## Sprint 7 :
+## Sprint 7
 
 Implémentation du capteur de luminosité avec levé d'alerte a partir d'un certain seuil.
 
-## Sprint 8 :
+## Sprint 8
 
 Mise en place physique du projet, avec intégration du système dans notre enveloppe. 
 
-## Sprint 9 :
+## Sprint 9
 
 Finalisation du produit, nettoyage et mise en production.
