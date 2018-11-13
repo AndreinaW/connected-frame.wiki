@@ -26,7 +26,7 @@ Différenciation de plusieurs visages intelligente (reconnaissance de visage). O
 
 ## Sprint 7
 
-Implémentation du capteur de luminosité avec levé d'alerte a partir d'un certain seuil. 
+Implémentation du capteur de luminosité avec levé d'alerte a partir d'un certain seuil. La mise en place du service de message afin d' informer les propriétaires de l'objet si la valeur maximale du seuil de luminosité est dépassée depuis un certain temps.
 
 ## Sprint 8
 
