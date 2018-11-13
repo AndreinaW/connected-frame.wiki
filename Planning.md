@@ -6,11 +6,11 @@ Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'envi
 
 ## Sprint 2 :
 
-Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage. Extraction de plusieurs données et exposition sur l'API de notre service.
+Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage. Extraction de plusieurs données et exposition sur l'API de notre service. Modélisation de l'enveloppe basique pour le raspberry.
 
 ## Sprint 3 :
 
-Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition ...).
+Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition ...). Modélisation complète de l'enveloppe.
 
 ## Sprint 4 :
 
@@ -30,6 +30,7 @@ Implémentation du capteur de luminosité avec levé d'alerte a partir d'un cert
 
 ## Sprint 8 :
 
+Mise en place physique du projet, avec intégration du système dans notre enveloppe. 
 
 ## Sprint 9 :
 
