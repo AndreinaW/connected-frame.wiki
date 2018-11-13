@@ -1,5 +1,5 @@
-La partie logiciel embarqué (dont on parle plus précisément sur la page "Description de l'architecture matérielle et logicielle du projet") de notre raspberry pi consiste de:
+La partie logiciel embarqué de notre Raspberry PI, dont on parle plus précisément sur la page [_Description de l'architecture matérielle et logicielle du projet_](https://github.com/AndreinaW/connected-frame/wiki/Description-de-l'architecture-mat%C3%A9rielle-et-logicielle-du-projet), consiste de:
 
-- Un logiciel Kalliope ainsi que tous les fichiers avec les mots clés et des partie "cerveau" que Kalliope utilise afin de pouvoir remplir ses fonctionnalités.
+- Le logiciel Kalliope qui échangera des informations avec les utilisateurs en étant toujours à l’écoute de mots clés qui lui permet de répondre correctement aux demandés des utilisateurs.
 
-- Une bibliothèque openCV qui va nous permettre la détection de visage afin de pouvoir prendre un photo. Ensuite ce photo sera envoyer vers le serveur pour pouvoir effectuer plusieurs manipulations dessus.
+- La librairie OpenCV qui va nous permettre faire la détection de visage afin de pouvoir prendre une photo et l'envoyer vers Face API pour des analyses plus profond.
