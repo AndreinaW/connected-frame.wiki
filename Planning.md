@@ -14,7 +14,7 @@ Exposition des données de notre service sous forme statistiques basiques (moyen
 
 ## Sprint 4
 
-Exposition des données de notre service sous forme visuelles (graphe, charte, etc.). Impression d'enveloppe et correction de modèle s'il faut.
+Exposition des données de notre service sous forme visuelles (graphe, charte, etc.). Impression d'enveloppe et correction de modèle s'il faut. La suite du développement de API questions/réponses pour Kalliope.  
 
 ## Sprint 5
 
