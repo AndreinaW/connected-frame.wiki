@@ -6,6 +6,7 @@ Mise en place des capteurs, de la lecture primaire de leurs valeurs et de l'envi
 
 ## Sprint 2 :
 
+Intégration OpenCV et Kalliope sur une seule et unique Raspberry.  
 Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'appel inutiles. Déclencher Kalliope uniquement à la détection d'un visage. Extraction de plusieurs données et exposition sur l'API de notre service. Modélisation de l'enveloppe basique pour le raspberry.
 
 ## Sprint 3 :
