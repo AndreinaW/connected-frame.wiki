@@ -8,4 +8,4 @@ Des capteurs seront donc disposés sur notre raspberry (caméra, le capteur de l
 
 Des enceintes connecté par le bluetooth seront également disponibles et utilisées pour délivrer certains services. Par exemple, dans le cas d'une oeuvre, un visiteur fera une requête vocale. Le raspberry enverra l'audio à une API nous permettant d'interpréter la demande et d'en extraire les intérêts. Les informations relatives à la demande seront alors prononcées par les enceintes. Le fait qu'on va utiliser les haut-parleurs avec un bluetooth va permettre de les place dans l'endroit conçu pour ça.
 
-L'integrité sera placé dans un boîtier de forme rectangulaire qui aura une découpure pour que le camera et le capteur de luminosité puissent capter son environnement.
+L’intégrité sera placé dans un boîtier de forme rectangulaire qui aura une découpure pour que le camera et le capteur de luminosité puissent capter son environnement.
