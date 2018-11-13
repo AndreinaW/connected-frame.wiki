@@ -1,5 +1,3 @@
-# Description des Services Ambiants à l'usager
-
 Pour mieux comprendre l'idée de notre projet et les contextes où il peut être utilisé voici les scénarios que nous proposons avec les personas correspondent.
 
 ## Personas
