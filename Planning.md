@@ -1,32 +1,15 @@
-## Sprint 1:
-* **Visual:**
-* **Audio:**
-  * get the speakers working with bluetooth
-  * make kalliope read information from a file 
-  * see how to include all fichiers with *
-  * API: turn on/off kalliope
-  * API: CRUD orders with their response ()   ->  we generate the corresponding .yml and include it in the brain.yml
-  * API: in the order's response they can introduce text, text file, url (maybe)
+# Planning
 
-## Sprint 2:
+Pour le planning à vernir nous utiliserons un approche _Agile_ avec quelques sprints pour un développement itérative. Voici les différents sprints:
+
+## Sprint 1
+
+Finaliser la mise en place des outils de travail et de matériels sur une même Raspberry. Correction de problème d'enceintes Bluetooth. Définition et implémentation des services apportés par l’API au niveau de Kalliope.
+
+## Sprint 2
 
 
-## Sprint 3:
+## Sprint 3
 
 
-## Sprint 4:
-
-
-## Sprint 5:
-
-
-## Sprint 6:
-
-
-## Sprint 7:
-
-
-## Sprint 8:
-
-
-## Sprint 9:
+## Sprint 4
