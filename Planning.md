@@ -11,8 +11,7 @@ Implémenter une détection de visage plus fine sur OpenCV pour ne pas lancer d'
 
 ## Sprint 3 :
 
-Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition ...). Modélisation complète de l'enveloppe.
-
+Exposition des données de notre service sous forme statistiques basiques (moyenne, répartition ...). Modélisation complète de l'enveloppe. Implementation d'un walking skeleton de notre API qui va permettre de rajouter des nouvelles question et réponses possiblés pour Kalliope.
 ## Sprint 4 :
 
 Exposition des données de notre service sous forme visuelles (graphe, charte...).
