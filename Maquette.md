@@ -9,3 +9,8 @@ Ce même boitier sera rattacher à un système de pivot qui offrira une orientat
 
 Nous nous sommes initialement basé sur ce modèle-ci pour le boitier de la Raspberry Pi 3 / GrovePi + _(https://grabcad.com/library/raspberry-pi-3-b-vesa-mounted-case-1)_:
 
+![Boitier Raspberry Pi](https://github.com/AndreinaW/connected-frame/blob/master/raspberry_box.jpg)
+
+Pour le système d'attache / accroche qui permet au boitier déporté contenant nos différernts périphériques nous nous sommes basés sur ce système là _(https://grabcad.com/library/the-webcam-1)_ :
+
+![Logitech C270](https://github.com/AndreinaW/connected-frame/blob/master/Logitech_C270.jpg)
