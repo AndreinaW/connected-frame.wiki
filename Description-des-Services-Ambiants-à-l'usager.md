@@ -1,10 +1,10 @@
-Pour mieux comprendre l'idée de notre projet et les contextes où il peut être utilisé voici les scénarios que nous proposons avec les personas correspondent.
+Pour mieux comprendre l'idée de notre projet et les contextes où il peut être utilisé voici les scénarios que nous proposons avec les personas correspondant.
 
 ## Personas
 
 ### Claude
 
-Claude, 35 ans, propriétaire d'un musée, fan d'arts en tout genre et lui même adepte des visites de musée et expositions d'arts aimerait connaître les impressions des visiteurs face aux oeuvres d'arts qu'il expose dans son propre musée. De cette manière il pourra adapter les expositions en fonction des résultats qu'il observera.
+Claude, 35 ans, propriétaire d'un musée, fan d'arts en tout genre et lui même adepte des visites de musée et expositions d'arts, aimerait connaître les impressions des visiteurs face aux oeuvres d'arts qu'il expose dans son propre musée. De cette manière il pourra adapter les expositions en fonction des résultats qu'il observera.
 
 ### Pierre
 
@@ -14,8 +14,7 @@ Pierre, 48 ans, amateur d'arts, et plus particulièrement de peinture, réalise 
 
 ### Scénario 1 - Contexte : musée
 
-Pierre se rend au musée Matisse à Nice et se place devant la peinture "Nature morte aux livres". L'objet FramePlus est attaché au cadre du tableau. Comme Pierre l'a toujours souhaité, grâce à Frameplus, il peut enfin poser les questions qu'il veut pour obtenir des informations concernant la peinture: qui est le peintre, que symbolise la peinture, quelle est la date à laquelle le tableau a été peint, ou tout autre informations dont aurait besoin Pierre.
-
+Pierre se rend au musée Matisse à Nice et se place devant la peinture "Nature morte aux livres". L'objet FramePlus est attaché au cadre du tableau. Comme Pierre l'a toujours souhaité, grâce à Frameplus, il peut enfin poser les questions qu'il veut pour obtenir des informations concernant la peinture : qui est le peintre, que symbolise la peinture, quelle est la date à laquelle le tableau a été peint, ou tout autre informations dont aurait besoin Pierre.
 
 ### Scénario 2 - Contexte : vernissage
 
