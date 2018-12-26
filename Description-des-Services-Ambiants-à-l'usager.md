@@ -20,4 +20,4 @@ Pierre se rend au musée Matisse à Nice et se place devant la peinture "Nature 
 
 Pierre se rend à un n-ième vernissage, il passe devant une multitude de tableaux, tout en s'arrêtant devant chacun de ces tableaux en les contemplant. Tous les tableaux étant équipés de FramePlus, des données relatives à Pierre ont été récoltées, comme l'expression de son visage, son sexe, ou encore son âge. Des statistiques pourront alors être extraites et utilisées par Claude. Ce dernier pourra alors avoir des retours quant à ses expositions et adapter le contenu de ses expositions à l'avenir.
 
-![Storyboard](https://github.com/AndreinaW/connected-frame/blob/master/storyboard_picture.jpg)
+![Storyboard](https://github.com/AndreinaW/connected-frame/blob/master/wiki/storyboard_picture.jpg)
