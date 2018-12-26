@@ -23,4 +23,4 @@ Pour terminer, nous disposerons d'un service pour le traitement des données voc
 
 Voici un schéma plus représentatif de toute l'architecture :
 
-[Schéma architecture](https://github.com/AndreinaW/connected-frame/blob/master/wiki/architecture_sheme.jpg)
+[Schéma architecture](https://github.com/AndreinaW/connected-frame/blob/master/wiki/architecture_scheme.jpg)
