@@ -25,4 +25,6 @@ Voici un schéma plus représentatif de toute l'architecture :
 
 ![Schéma architecture](https://github.com/AndreinaW/connected-frame/blob/master/wiki/architecture_scheme.jpg)
 
+Dataflow :
+
 ![Schéma dataflow](https://github.com/AndreinaW/connected-frame/blob/master/wiki/dataflow.jpg)
